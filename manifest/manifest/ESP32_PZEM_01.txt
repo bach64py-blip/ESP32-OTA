@@ -1,0 +1,5 @@
+device=ESP32_PZEM_01
+version=1.0.0
+size=0
+sha256=CHUA_CO_SHA256
+firmware=https://github.com/TEN_TAI_KHOAN/ESP32-OTA/releases/latest/download/ESP32_PZEM_01.bin
